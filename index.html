@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PORTFOLIO</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav>
+    <ul>
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#projects">My Work</a></li>
+      <li><a href="#contact">Say Hello</a></li>
+    </ul>
+  </nav>
+
+  <section id="hero">
+    <h1>Hey there 👋, I'm <span id="typed-text"></span></h1>
+    <p>I craft beautiful, user-friendly websites with clean code and a lot of heart.</p>
+    <button id="theme-toggle">🌙 Toggle Dark Mode</button>
+  </section>
+
+  <section id="projects">
+    <h2>Things I've Built</h2>
+    <div class="project-grid">
+      <div class="card">
+        <h3>Task Manager</h3>
+        <p>A feature-rich task management app built with a full-stack approach.</p>
+        <a href="https://github.com/ananyaananthula/Task_Manager" target="_blank">Check it out →</a>
+      </div>
+      <div class="card">
+        <h3>Tic Tac Toe Game</h3>
+        <p>A fun browser-based Tic Tac Toe game built using HTML, CSS, and JavaScript.</p>
+        <a href="https://github.com/ananyaananthula/SCT_WD_03" target="_blank">Try the demo →</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Let's Connect!</h2>
+    <p>If you’d like to work together or just say hi, don’t hesitate to reach out.</p>
+    <button onclick="contactMe()">📬 Contact Me</button>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
